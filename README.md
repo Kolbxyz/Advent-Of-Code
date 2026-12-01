@@ -1,4 +1,8 @@
-# Advent-Of-Code-2025
+# Advent-Of-Code
+## 2026
+Day 1: ⭐⭐  
+
+## 2025
 Day 1: ⭐⭐  
 Day 2: ⭐⭐  
 Day 3: ⭐⭐  
@@ -10,4 +14,4 @@ Day 8: ⭐⭐
 Day 9: ⭐⭐  
 Day 10: ⭐⭐  
 Day 11: ⭐⭐  
-Day 12: ⭐⭐  
+Day 12: ⭐⭐
