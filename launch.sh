@@ -1,20 +1,24 @@
 #!/bin/bash
-if [ $# == 2 ]; then
-    if [ -f "./2025/Day$1/Task$2/main.lua" ]; then
-        lua ./2025/Day$1/Task$2/main.lua
-    elif [ -f "./2025/Day$1/Task$2/main.luau" ]; then
-        luau ./2025/Day$1/Task$2/main.luau
-    else
-        if [ -d "./2025/Day$1" ]; then
-            if [ -d "./2025/Day$1/Task$2/" ]; then
-                echo "Nothing to execute."
-            else
-                echo "Couldn't find task $2."
-            fi
-        else
-            echo "This day ($1) does not exist."
-        fi
-    fi
+# Usage: ./launch.sh <year> <day> <task>    e.g. ./launch.sh 2026 01 1
+if [ $# -ne 3 ]; then
+    echo "Usage: $0 <year> <day> <task>   (e.g. $0 2026 01 1)"
+    exit 1
+fi
+
+dir="./$1/Day$2/Task$3"
+
+if [ ! -d "./$1/Day$2" ]; then
+    echo "This day ($1/Day$2) does not exist."
+elif [ ! -d "$dir" ]; then
+    echo "Couldn't find task $3."
+elif [ -f "$dir/main.cs" ]; then
+    dotnet run "$dir/main.cs"
+elif [ -f "$dir/main.luau" ]; then
+    luau "$dir/main.luau"
+elif [ -f "$dir/main.lua" ]; then
+    lua "$dir/main.lua"
+elif [ -f "$dir/main.py" ]; then
+    python3 "$dir/main.py"
 else
-    echo "Command needs exactly 2 arguments."
+    echo "Nothing to execute."
 fi
