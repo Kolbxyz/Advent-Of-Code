@@ -1,21 +1,15 @@
-// deps
-using System.Linq;
-
 // main.cs
-string str = File.ReadAllText("./2026/Day02/input");
-var colors = "roygbv";
-var vals = colors
-    .Select((character, index) => new { character, index })
-    .ToList();
+string str = File.ReadAllText("./2026/Day02/input").Trim();
+int ans = 0;
+int i = 0;
+string colors = "roygbv";
 
 // main loop
-int ans = 0;
-int ptr = 0;
-foreach (char next in str) {
+foreach (char next in str)
+{
     if (next == '\n' || next == 0) break;
-    int curr = colors[ptr % colors.Length];
-    Console.WriteLine($"Next color is: {next} : {curr - 97}");
-    ++ptr;
+    do { i = (i + 1) % colors.Length; ++ans; }
+    while (colors[i] != next);
 }
 
 // answer
