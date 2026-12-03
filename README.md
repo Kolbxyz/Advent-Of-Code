@@ -10,6 +10,7 @@ Puzzle inputs are not committed. Put yours at `<year>/DayXX/input` (or `TaskN/in
 | Day | Part 1 | Part 2 |
 |:---:|:------:|:------:|
 | [01](https://adventofcode.com/2026/day/1) | [⭐](2026/Day01/Task1/main.cs) | [⭐](2026/Day01/Task2/main.cs) |
+| [02](https://adventofcode.com/2026/day/2) | [⭐](2026/Day02/Task1/main.cs) | [⭐](2026/Day02/Task2/main.cs) |
 
 ## 2025 · Lua / Luau
 
